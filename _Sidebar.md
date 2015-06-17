@@ -1,9 +1,12 @@
 ## Overview
 * Quick start (dddlib)
 * Quick start (dddlib.Persistence)
+* Domain model reuse
+* Persistence independence
+* Extensibility
 * FAQ
 
-## dddlib Features
+## dddlib
 * Value object equality
 * Entity equality
 * Aggregate root equality
@@ -16,13 +19,8 @@
 * Aggregate root mementos
 * Value object serialization
 
-## dddlib.Persistence Features:
+## dddlib.Persistence
 * Memory memento persistence
 * Memory event persistence
 * SQL Server memento persistence
 * SQL Server event persistence
-
-## Additional Information
-* Domain model reuse
-* Persistence independence
-* Extensibility
