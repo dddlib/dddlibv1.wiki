@@ -1,6 +1,7 @@
 ## Overview
-* Quick start (dddlib)
-* Quick start (dddlib.Persistence)
+* Quickstart
+* Quickstart (persistence)
+* Guidelines
 * Domain model reuse
 * Persistence independence
 * Extensibility
