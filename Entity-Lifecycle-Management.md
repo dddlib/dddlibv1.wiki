@@ -19,7 +19,8 @@ public class Car : dddlib.Entity
         // the author of the model is responsible for this logic...
         if (this.IsDestroyed)
         {
-            throw new dddlib.BusinessException("Cannot drive a car that has been scrapped!");
+            throw new dddlib.BusinessException(
+                "Cannot drive a car that has been scrapped!");
         }
 
         // drive somewhere...
