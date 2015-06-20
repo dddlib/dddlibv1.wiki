@@ -1,7 +1,8 @@
 > Many objects have no conceptual identity. These objects describe some characteristic of a thing.  
 > _Eric Evans, Domain-driven Design: Tackling Complexity in the Heart of Software_
 
-### Default Value Object Equality
+In **dddlib**, value object equality is determined by the values of the public properties of a value object. If custom value object equality is required then this can be specified in the bootstrapper for the assembly.
+
 Below is a value object modelling a (trivial) vehicle registration:
 ```csharp
 public class Registration : dddlib.ValueObject<Registration>
