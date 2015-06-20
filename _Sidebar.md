@@ -16,7 +16,7 @@
 * Aggregate root event application
 * Aggregate root entity mapping
 * Aggregate root value object mapping
-* Aggregate root lifecycle management
+* [[Aggregate root lifecycle management]]
 * Aggregate root mementos
 * Value object serialization
 
