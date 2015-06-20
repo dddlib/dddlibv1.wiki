@@ -10,7 +10,7 @@
 ## dddlib
 * [[Value object equality]]
 * [[Entity equality]]
-* Aggregate root equality
+* [[Aggregate root equality]]
 * Entity lifecycle management
 * Business exceptions
 * Aggregate root event application
