@@ -11,7 +11,7 @@
 * [[Value object equality]]
 * [[Entity equality]]
 * [[Aggregate root equality]]
-* Entity lifecycle management
+* [[Entity lifecycle management]]
 * Business exceptions
 * Aggregate root event application
 * Aggregate root entity mapping
