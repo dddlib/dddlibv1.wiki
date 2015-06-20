@@ -14,20 +14,16 @@ public class Car : dddlib.Entity
     [dddlib.NaturalKey]
     public string Registration { get; private set; }
 
-    public void DriveSomewhere()
+    public void Scrap()
     {
         // the author of the model is responsible for this logic...
         if (this.IsDestroyed)
         {
             throw new dddlib.BusinessException(
-                "Cannot drive a car that has been scrapped!");
+                "Cannot scrap a car that has already been scrapped!");
         }
 
-        // drive somewhere...
-    }
-
-    public void Scrap()
-    {
+        // this call sets the value of 'this.IsDestroyed' to 'true'
         this.EndLifecycle();
     }
 }
