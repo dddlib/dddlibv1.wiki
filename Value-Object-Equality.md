@@ -52,7 +52,7 @@ internal class RegistrationEqualityComparer : System.Collections.Generic.IEquali
 Instances of this registration now exhibit case-insensitive value equality:
 ```csharp
 var registration = new Registration("W807ASB");
-var otherRegistration = new Registration("w807asb");
+var otherRegistration = new Registration("w807asb"); // different case
 
 // these are equal
 var areEqual = registration == otherRegistration;
