@@ -9,15 +9,15 @@
 * FAQ
 
 ## dddlib
-### Value Objects
+##### Value Objects
 * [[Value object equality]]
 * Value object serialization
 
-### Entities
+##### Entities
 * [[Entity equality]]
 * [[Entity lifecycle management]]
 
-### Aggregate Roots
+##### Aggregate Roots
 * [[Aggregate root equality]]
 * [[Aggregate root lifecycle management]]
 * Aggregate root event application
@@ -25,7 +25,7 @@
 * Aggregate root value object mapping
 * Aggregate root mementos
 
-### Other
+##### Other
 * [[Natural Key]]
 * [[Business exception]]
 
