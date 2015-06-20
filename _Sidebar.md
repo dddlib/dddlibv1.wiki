@@ -4,6 +4,7 @@
 * Guidelines
 * Domain model reuse
 * Persistence independence
+* [[Bootstrapper]]
 * Extensibility
 * FAQ
 
@@ -12,7 +13,7 @@
 * [[Entity equality]]
 * [[Aggregate root equality]]
 * [[Entity lifecycle management]]
-* Business exceptions
+* [[Business exception]]
 * Aggregate root event application
 * Aggregate root entity mapping
 * Aggregate root value object mapping
