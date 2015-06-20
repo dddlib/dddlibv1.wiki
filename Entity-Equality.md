@@ -32,7 +32,8 @@ internal class Bootstrapper : dddlib.Configuration.IBootstrapper
 {
     public void Bootstrap(IConfiguration configure)
     {
-        configure.Entity<Vehicle>().ToUseNaturalKey(vehicle => vehicle.Registration);
+        configure.Entity<Vehicle>()
+            .ToUseNaturalKey(vehicle => vehicle.Registration);
     }
 }
 ```
