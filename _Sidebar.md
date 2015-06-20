@@ -9,17 +9,25 @@
 * FAQ
 
 ## dddlib
+### Value Objects
 * [[Value object equality]]
+* Value object serialization
+
+### Entities
 * [[Entity equality]]
-* [[Aggregate root equality]]
 * [[Entity lifecycle management]]
-* [[Business exception]]
+
+### Aggregate Roots
+* [[Aggregate root equality]]
+* [[Aggregate root lifecycle management]]
 * Aggregate root event application
 * Aggregate root entity mapping
 * Aggregate root value object mapping
-* [[Aggregate root lifecycle management]]
 * Aggregate root mementos
-* Value object serialization
+
+### Other
+* [[Natural Key]]
+* [[Business exception]]
 
 ## dddlib.Persistence
 * Memory memento persistence
