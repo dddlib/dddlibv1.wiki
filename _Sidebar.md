@@ -8,7 +8,7 @@
 * FAQ
 
 ## dddlib
-* Value object equality
+* [[Value object equality]]
 * Entity equality
 * Aggregate root equality
 * Entity lifecycle management
