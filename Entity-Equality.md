@@ -1,7 +1,6 @@
 > Many objects hare fundamentally defined by their attributes, but rather by a thread of continuity and identity.  
 > _Eric Evans, Domain-driven Design: Tackling Complexity in the Heart of Software_
 
-### Entity Equality
 In **dddlib**, entity equality is determined by the value of the natural key of the entity. The natural key for an entity can be specified in the metadata of the entity class or in the bootstrapper for the assembly.
 
 Below is an entity modelling a (trivial) vehicle:
