@@ -1,10 +1,9 @@
 ## Overview
 * Quickstart
-* Quickstart (persistence)
 * Guidelines
-* Domain model reuse
-* Persistence independence
-* [[Bootstrapper]]
+* Concepts
+ - Domain model reuse
+ - Persistence independence
 * Extensibility
 * FAQ
 
@@ -22,10 +21,14 @@
  - Aggregate root entity mapping
  - Aggregate root value object mapping
  - Aggregate root mementos
-* [[Business exception]]
+* Some Other Stuff
+ - [[Business exception]]
+ - [[Bootstrapper]]
 
 ## dddlib.Persistence
-* Memory memento persistence
-* Memory event persistence
-* SQL Server memento persistence
-* SQL Server event persistence
+* In-Memory Persistence
+ - Memory memento persistence
+ - Memory event persistence
+* SQL Server Persistence
+ - SQL Server memento persistence
+ - SQL Server event persistence
