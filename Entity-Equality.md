@@ -1,4 +1,4 @@
-In **dddlib**, entity equality is determined by the value of the natural key of the entity. The natural key for an entity can be specified in the metadata of the entity class or in the [[bootstrapper]] for the assembly.
+In **dddlib** entity equality is determined by the value of the natural key of the entity. The natural key for an entity can be specified in the metadata of the entity class or in the [[bootstrapper]] for the assembly.
 
 Below is an entity modelling a (trivial) vehicle:
 ```csharp
