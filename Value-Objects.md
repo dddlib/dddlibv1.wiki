@@ -1,4 +1,4 @@
-> Many objects hare fundamentally defined by their attributes, but rather by a thread of continuity and identity.  
+> Many objects have no conceptual identity. These objects describe some characteristic of a thing.  
 > _Eric Evans, Domain-driven Design: Tackling Complexity in the Heart of Software_
 
 In **dddlib**, the following features are supported:
