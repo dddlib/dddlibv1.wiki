@@ -1,4 +1,4 @@
-In **dddlib**, it is not always possible to specify all the features that you want to take advantage of in the model itself. In this case you can create a bootstrapper by implementing the ```dddlib.Configuration.IBootstrapper``` interface. Only one instance of a bootstrapper is allowed per-assembly. It is recommended that the bootstrapper is declared with internal scope.
+In **dddlib** it is not always possible to specify all the features that you want to take advantage of in the model itself. In this case you can create a bootstrapper by implementing the ```dddlib.Configuration.IBootstrapper``` interface. Only one instance of a bootstrapper is allowed per-assembly. It is recommended that the bootstrapper is declared with internal scope.
 
 Below is an example of a bootstrapper:
 ```csharp
