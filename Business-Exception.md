@@ -8,7 +8,6 @@ public class Registration : dddlib.ValueObject<Registration>
 {
     public Registration(string number)
     {
-        // business logic...
         if (string.IsNullOrEmpty(number) ||
             !number.StartsWith("J", System.StringComparison.OrdinalIgnoreCase))
         {
