@@ -4,7 +4,7 @@ Below is an example of a bootstrapper:
 ```csharp
 internal class Bootstrapper : dddlib.Configuration.IBootstrapper
 {
-    public void Bootstrap(IConfiguration configure)
+    public void Bootstrap(dddlib.Configuration.IConfiguration configure)
     {
         configure.AggregateRoot<Car>()
             .ToReconstituteUsing(() => new Car())
