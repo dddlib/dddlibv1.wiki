@@ -27,33 +27,49 @@ The serialized representation of that registration would look like this:
 {"Number":"W807ASB"}
 ```
 #### Custom Value Object Serialization
-If a value object requires custom serialization it is possible to specify a serializer in the [[bootstrapper]].
-For example, to make the registration serialize to a string:
-```csharp
-internal class Bootstrapper : dddlib.Configuration.IBootstrapper
-{
-    public void Bootstrap(IConfiguration configure)
-    {
-        configure.ValueObject<Registration>()
-            .ToUseValueObjectSerializer(new RegistrationSerializer());
-    }
-}
+If a value object requires custom serialization it is possible to specify a serializer in the [[bootstrapper]]. You can do this in 2 ways. The examples below demonstrate how to make the registration serialize to a string.
 
-internal class RegistrationSerializer : dddlib.Runtime.IValueObjectSerializer
-{
-    public string Serialize(object valueObject)
-    {
-        var registration = (Registration)valueObject;
-        return registration.Number;
-    }
+* Either, implement ```dddlib.Runtime.IValueObjectSerializer``` interface:  
+  ```csharp
+  internal class Bootstrapper : dddlib.Configuration.IBootstrapper
+  {
+      public void Bootstrap(IConfiguration configure)
+      {
+          configure.ValueObject<Registration>()
+              .ToUseValueObjectSerializer(new RegistrationSerializer());
+      }
+  }
+  
+  internal class RegistrationSerializer : dddlib.Runtime.IValueObjectSerializer
+  {
+      public string Serialize(object valueObject)
+      {
+          var registration = (Registration)valueObject;
+          return registration.Number;
+      }
+  
+      public object Deserialize(string serializedValueObject)
+      {
+          return new Registration(serializedValueObject);
+      }
+  }
+  ```
 
-    public object Deserialize(string serializedValueObject)
-    {
-        return new Registration(serializedValueObject);
-    }
-}
-```
-The serialized instance of that registration would now look like this:
+* or, provide serialization delegates:  
+  ```csharp
+  internal class Bootstrapper : dddlib.Configuration.IBootstrapper
+  {
+      public void Bootstrap(IConfiguration configure)
+      {
+          configure.ValueObject<Registration>()
+              .ToUseValueObjectSerializer(
+                  registration => registration.Number, 
+                  number => new Registration(number));
+      }
+  }
+  ```  
+
+In both these cases the serialized instance of that registration would now look like this:
 ```json
 "W807ASB"
 ```
