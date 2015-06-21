@@ -7,7 +7,6 @@ public class Car : dddlib.AggregateRoot
 {
     public Car(string registration)
     {
-        // business logic goes here...
         this.Apply(new CarRegistered { Registration = registration });
     }
 
