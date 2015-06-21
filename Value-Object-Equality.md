@@ -21,7 +21,7 @@ var otherRegistration = new Registration("W807ASB");
 // these are equal
 var areEqual = registration == otherRegistration;
 ```
-### Custom Value Object Equality
+#### Custom Value Object Equality
 If a value object requires custom value equality it is possible to specify an equality comparer in the [[bootstrapper]].  
 For example, to make the registration case-insensitive:
 ```csharp
