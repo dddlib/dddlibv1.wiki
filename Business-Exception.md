@@ -13,7 +13,7 @@ public class Registration : dddlib.ValueObject<Registration>
         {
             throw new dddlib.BusinessException(
                 string.Format(
-                    "The specified registration '{0}' does not start with a 'J'.", 
+                    "The specified registration '{0}' must start with a 'J'.", 
                     number));
         }
 
