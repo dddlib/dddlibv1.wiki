@@ -27,7 +27,7 @@ For example, to make the registration case-insensitive:
 ```csharp
 internal class Bootstrapper : dddlib.Configuration.IBootstrapper
 {
-    public void Bootstrap(IConfiguration configure)
+    public void Bootstrap(dddlib.Configuration.IConfiguration configure)
     {
         configure.ValueObject<Registration>()
             .ToUseEqualityComparer(new RegistrationEqualityComparer());
