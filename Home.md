@@ -1,4 +1,4 @@
-![dddlib](https://raw.githubusercontent.com/dddlib/dddlib/dev/assets/dddlib_large.png)
+![dddlib](https://raw.githubusercontent.com/dddlib/dddlib/dev/assets/dddlib_cropped.png)
 ### TL;DR
 Qucikstart
 
