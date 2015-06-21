@@ -22,7 +22,7 @@
  - [[Value Object Mapping|Aggregate root value object mapping]]
  - [[Entity Mapping|Aggregate root entity mapping]]
  - [[Mementos|Aggregate root mementos]]
-* [[Business exceptions]]
+* [[Business Exceptions]]
 
 ## dddlib.Persistence
 * In-Memory Persistence
