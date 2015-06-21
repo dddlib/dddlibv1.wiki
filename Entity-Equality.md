@@ -9,6 +9,7 @@ public class Vehicle : dddlib.Entity
         this.Registration = registration;
     }
 
+    // decorate the natural key property with the NaturalKey attribute
     [dddlib.NaturalKey]
     public string Registration { get; private set; }
 }
