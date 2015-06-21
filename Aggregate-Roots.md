@@ -1,7 +1,7 @@
 > Aggregates mark off the scope within which invariants have to be maintained at every stage of the lifecycle.  
 > _Eric Evans, Domain-driven Design: Tackling Complexity in the Heart of Software_
 
-In **dddlib***, the following features are supported:
+In **dddlib**, the following features are supported:
 * [[Aggregate root equality]] enables the author to specify the natural key of an entity which is then used for equality operations.
 
 * [[Aggregate root lifecycle management]] enables the author to control the behaviour of an entity based on providing information on whether it's lifecycle has ended or not.
