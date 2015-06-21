@@ -6,7 +6,6 @@ public class Registration : dddlib.ValueObject<Registration>
 {
     public Registration(string number)
     {
-        // business logic goes here...
         this.Number = number;
     }
  
