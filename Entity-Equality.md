@@ -6,7 +6,6 @@ public class Vehicle : dddlib.Entity
 {
     public Vehicle(string registration)
     {
-        // business logic goes here...
         this.Registration = registration;
     }
 
