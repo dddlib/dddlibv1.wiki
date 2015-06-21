@@ -8,7 +8,7 @@
 * FAQ
 
 ## dddlib
-* Value Objects
+* [[Value Objects]]
  - [[Equality|Value object equality]]
  - [[Serialization|Value object serialization]]
 * Entities
