@@ -5,7 +5,8 @@
  - Domain model reuse
  - [[Persistence Ignorance]]
 * Extensibility
-* FAQ
+* Configuration
+ - [[Bootstrapper]]
 
 ## dddlib
 * [[Value Objects]]
@@ -21,9 +22,7 @@
  - [[Value Object Mapping|Aggregate root value object mapping]]
  - [[Entity Mapping|Aggregate root entity mapping]]
  - [[Mementos|Aggregate root mementos]]
-* Other Stuff
- - [[Business exception]]
- - [[Bootstrapper]]
+* [[Business exceptions]]
 
 ## dddlib.Persistence
 * In-Memory Persistence
