@@ -11,10 +11,10 @@
 * [[Value Objects]]
  - [[Equality|Value object equality]]
  - [[Serialization|Value object serialization]]
-* Entities
+* [[Entities]]
  - [[Equality|Entity equality]]
  - [[Lifecycle Management|Entity lifecycle management]]
-* Aggregate Roots
+* [[Aggregate Roots]]
  - [[Equality|Aggregate root equality]]
  - [[Lifecycle Management|Aggregate root lifecycle management]]
  - [[Event Application|Aggregate root event application]]
