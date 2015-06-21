@@ -4,7 +4,7 @@ The only (optional) difference is when specifying the natural key of an aggregat
 ```csharp
 internal class Bootstrapper : dddlib.Configuration.IBootstrapper
 {
-    public void Bootstrap(IConfiguration configure)
+    public void Bootstrap(dddlib.Configuration.IConfiguration configure)
     {
         configure.AggregateRoot<Car>()
             .ToUseNaturalKey(car => car.Registration);
