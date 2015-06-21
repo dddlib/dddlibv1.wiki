@@ -10,18 +10,18 @@
 
 ## dddlib
 * [[Aggregate Roots]]
- - [[Equality|Aggregate root equality]]
- - [[Lifecycle Management|Aggregate root lifecycle management]]
- - [[Event Application|Aggregate root event application]]
- - [[Value Object Mapping|Aggregate root value object mapping]]
- - [[Entity Mapping|Aggregate root entity mapping]]
- - [[Mementos|Aggregate root mementos]]
+ - [[Equality|Aggregate Root Equality]]
+ - [[Lifecycle Management|Aggregate Root Lifecycle Management]]
+ - [[Event Application|Aggregate Root Event Application]]
+ - [[Value Object Mapping|Aggregate Root Value Object Mapping]]
+ - [[Entity Mapping|Aggregate Root Entity Mapping]]
+ - [[Mementos|Aggregate Root Mementos]]
 * [[Entities]]
- - [[Equality|Entity equality]]
- - [[Lifecycle Management|Entity lifecycle management]]
+ - [[Equality|Entity Equality]]
+ - [[Lifecycle Management|Entity Lifecycle Management]]
 * [[Value Objects]]
- - [[Equality|Value object equality]]
- - [[Serialization|Value object serialization]]
+ - [[Equality|Value Object Equality]]
+ - [[Serialization|Value Object Serialization]]
 * [[Business Exceptions]]
 
 ## dddlib.Persistence
