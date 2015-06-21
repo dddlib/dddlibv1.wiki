@@ -1,4 +1,4 @@
-In **dddlib**, value object equality is determined by the values of the public properties of a value object. If custom value object equality is required then this can be specified in the [[bootstrapper]] for the assembly.
+In **dddlib** value object equality is determined by the values of the public properties of a value object. If custom value object equality is required then this can be specified in the [[bootstrapper]] for the assembly.
 
 Below is a value object modelling a (trivial) vehicle registration:
 ```csharp
