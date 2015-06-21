@@ -33,7 +33,7 @@ If a value object requires custom serialization it is possible to specify a seri
   ```csharp
   internal class Bootstrapper : dddlib.Configuration.IBootstrapper
   {
-      public void Bootstrap(IConfiguration configure)
+      public void Bootstrap(dddlib.Configuration.IConfiguration configure)
       {
           configure.ValueObject<Registration>()
               .ToUseValueObjectSerializer(new RegistrationSerializer());
@@ -59,7 +59,7 @@ If a value object requires custom serialization it is possible to specify a seri
   ```csharp
   internal class Bootstrapper : dddlib.Configuration.IBootstrapper
   {
-      public void Bootstrap(IConfiguration configure)
+      public void Bootstrap(dddlib.Configuration.IConfiguration configure)
       {
           configure.ValueObject<Registration>()
               .ToUseValueObjectSerializer(
