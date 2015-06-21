@@ -3,7 +3,7 @@
 * Guidelines
 * Concepts
  - Domain model reuse
- - Persistence independence
+ - [[Persistence Ignorance]]
 * Extensibility
 * FAQ
 
