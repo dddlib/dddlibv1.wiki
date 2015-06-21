@@ -1,4 +1,4 @@
-In **dddlib**, responsibility for managing entity lifecycle lies with the model author. However, there is the ability to use some of the base class functionality to record the end of an entity's lifecycle.
+In **dddlib** responsibility for managing entity lifecycle lies with the model author. However, there is the ability to use some of the base class functionality to record the end of an entity's lifecycle.
 
 Below is an example of a car model which makes use of the underlying entity lifecycle functionality. By calling ```this.EndLifecycle();``` the value of ```this.IsDestroyed``` is set to ```true```. This can then be explicitly used in other methods.
 
