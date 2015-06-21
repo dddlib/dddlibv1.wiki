@@ -26,7 +26,7 @@ It is also possible to specify the natural key of an entity in the [[bootstrappe
 ```csharp
 internal class Bootstrapper : dddlib.Configuration.IBootstrapper
 {
-    public void Bootstrap(IConfiguration configure)
+    public void Bootstrap(dddlib.Configuration.IConfiguration configure)
     {
         configure.Entity<Vehicle>()
             .ToUseNaturalKey(vehicle => vehicle.Registration);
