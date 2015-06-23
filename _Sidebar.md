@@ -1,20 +1,19 @@
 ## Overview
 * Quickstart
-* Guidelines
+* [[Guidelines]]
 * Concepts
  - [[Domain Model Reuse]]
  - [[Persistence Ignorance]]
 * Extensibility
-* Configuration
- - [[Bootstrapper]]
 
 ## dddlib
 * [[Aggregate Roots]]
  - [[Equality|Aggregate Root Equality]]
  - [[Lifecycle Management|Aggregate Root Lifecycle Management]]
  - [[Event Application|Aggregate Root Event Application]]
- - [[Value Object Mapping|Aggregate Root Value Object Mapping]]
  - [[Entity Mapping|Aggregate Root Entity Mapping]]
+ - [[Value Object Mapping|Aggregate Root Value Object Mapping]]
+ - [[Reconstitution]]
  - [[Mementos|Aggregate Root Mementos]]
 * [[Entities]]
  - [[Equality|Entity Equality]]
@@ -22,12 +21,13 @@
 * [[Value Objects]]
  - [[Equality|Value Object Equality]]
  - [[Serialization|Value Object Serialization]]
+* [[Bootstrapper]]
 * [[Business Exceptions]]
 
 ## dddlib.Persistence
-* In-Memory Persistence
- - [[Memento Persistence|Memory memento persistence]]
- - [[Event Persistence|Memory event persistence]]
-* SQL Server Persistence
- - [[Memento Persistence|SQL Server memento persistence]]
- - [[Event Persistence|SQL Server event persistence]]
+* [[Memento Persistence]]
+ - [[In-Memory|Memory Memento Persistence]]
+ - [[SQL Server|SQL Server Memento Persistence]]
+* [[Event Persistence]]
+ - [[In-Memory|Memory Event Persistence]]
+ - [[SQL Server|SQL Server Event Persistence]]
