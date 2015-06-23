@@ -14,7 +14,7 @@ internal class Bootstrapper : dddlib.Configuration.IBootstrapper
             .ToUseEqualityComparer(new RegistrationEqualityComparer())
             .ToUseValueObjectSerializer(new RegistrationSerializer())
             .ToMapToEvent<CarRegistered>(
-                (reg, @event) => @event.Registration = reg.Number });
+                (reg, @event) => @event.Registration = reg.Number);
     }
 }
 ```
