@@ -1,0 +1,1 @@
+Copyright (c) dddlib contributors. All rights reserved.
