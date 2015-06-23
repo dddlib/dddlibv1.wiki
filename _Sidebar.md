@@ -2,7 +2,7 @@
 * Quickstart
 * Guidelines
 * Concepts
- - Domain model reuse
+ - [[Domain Model Reuse]]
  - [[Persistence Ignorance]]
 * Extensibility
 * Configuration
