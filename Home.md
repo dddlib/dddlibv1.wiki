@@ -1,6 +1,6 @@
 ![dddlib](https://raw.githubusercontent.com/dddlib/dddlib/dev/assets/dddlib_cropped.png)
 ### TL;DR
-Qucikstart
+[[Qucikstart]]
 
 ### What is dddlib?
 A domain driven design library for .NET designed to take the pain out of coding domain models. Support is provided for [[value objects]], [[entities]], [[aggregate roots]], and [[business exceptions]]. Any models created with this library that are written following the [[guidelines]] may be packaged, and shipped in isolation. These models will automatically support [domain model reuse](./Concepts#domain-model-reuse) and [persistence ignorance](./Concepts#persistence-ignorance).
