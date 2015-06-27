@@ -4,6 +4,7 @@ First, add a protected internal default constructor to the aggregate root:
 ```csharp
 public class Vehicle : dddlib.AggregateRoot
 {
+    // used for reconstitution only
     protected internal Vehicle()
     {
     }
