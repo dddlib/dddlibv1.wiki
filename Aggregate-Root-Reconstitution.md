@@ -1,4 +1,4 @@
-In **dddlib** the act of reconstituting and aggregate root requires an uninitialized instance of the aggregate root in order to apply the saved state. This is achieved in the following manner:
+In **dddlib** the act of reconstituting and aggregate root requires an uninitialized instance of the aggregate root in order to apply the saved state. This can be achieved by following the steps below.
 
 First, add a protected internal default constructor to the aggregate root:
 ```csharp
