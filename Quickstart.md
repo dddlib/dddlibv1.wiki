@@ -1,0 +1,5 @@
+- Open Visual Studio
+- File > New > Project > Console Application
+- Enter a name for your application
+- Open Package Manager Console
+- ```PM> Install-Package dddlib```
