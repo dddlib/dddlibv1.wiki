@@ -23,9 +23,9 @@
 * [[Business Exceptions]]
 
 ## dddlib.Persistence
-* Memento Persistence
- - In-Memory|Memory Memento Persistence
- - SQL Server|SQL Server Memento Persistence
-* Event Persistence
- - In-Memory|Memory Event Persistence
- - SQL Server|SQL Server Event Persistence
+* [[Memento Persistence]]
+ - [[In-Memory|Memory Memento Persistence]]
+ - [[SQL Server|SQL Server Memento Persistence]]
+* [[Event Persistence]]
+ - [[In-Memory|Memory Event Persistence]]
+ - [[SQL Server|SQL Server Event Persistence]]
