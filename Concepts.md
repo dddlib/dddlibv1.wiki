@@ -1,0 +1,14 @@
+One of the driving factors behind the design of **dddlib** was to have a domain model that was entirely independent of the persistence layer. Any domain model created with this library that is written following the [[guidelines]] may be packaged, and shipped in isolation. These models will automatically support domain model reuse and persistence ignorance.
+
+#### Domain Model Reuse
+On occasion it may be desirable to reuse some part of an existing domain model. In this situation **dddlib** provides the original model author with the ability to customize all aspects of the model that are required to facilitate reuse.
+
+The linked topics below detail how to customize the model for reuse:
+* [[Aggregate Root Reconstitution]]
+* [[Aggregate Root Mementos]]
+* [[Value Object Serialization]]
+
+#### Persistence Ignorance
+Model authors should not have to consider the infrastructure-related logic required for persistence. However, some persistence concerns are specific to the model. These are detailed in the section above as they need to be addressed by the model author if they are intending to support domain model reuse.
+
+In many repository implementations equality operations for identity comparison are performed in the persistence layer. This makes no sense in the context of a domain model where the natural key of an aggregate may be a value object with a custom equality comparer. In **dddlib** all equality operations including identity comparison are persistence independent.
