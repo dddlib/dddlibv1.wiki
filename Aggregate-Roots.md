@@ -6,7 +6,7 @@ In **dddlib** the following features are supported:
 
 * [[Aggregate root lifecycle management]] enables the author to control the behaviour of an entity based on providing information on whether it's lifecycle has ended or not.
 
-* [[Aggregate root event application]] enables the author to design the model using an event based approach which in turn opens up the possibility of using [[event based persistence]].
+* [[Aggregate root event application]] enables the author to design the model using an event based approach which in turn opens up the possibility of using [event based persistence](./Concepts#event-based-persistence).
 
 * [[Aggregate root value object mapping]] provides the ability to pre-define value object to event mappings for use inside the aggregate root.
 
