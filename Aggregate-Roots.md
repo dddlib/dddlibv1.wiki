@@ -12,4 +12,6 @@ In **dddlib** the following features are supported:
 
 * [[Aggregate root entity mapping]] provides the ability to pre-define entity to event mappings for use inside the aggregate root.
 
+* [[Aggregate root reconstitution]] enables the author to specify the uninitialized factory used for reconstitution of the aggregate root.
+
 * [[Aggregate root mementos]] enables the author to control the representation of the aggregate root that is passed to the persistence layer.
