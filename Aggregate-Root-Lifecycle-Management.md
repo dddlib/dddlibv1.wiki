@@ -1,6 +1,6 @@
 In **dddlib** aggregate roots _are_ entities and, as such, use the underlying [[entity lifecycle management]] implementation.
 
-However, if the aggregate root is written to make use of [[aggregate root event application]] then it is possible to defer responsibility for lifecycle management to the base class. In the example below, calling the ```Scrap``` method more than once will throw a [[business exception]]. This happens because in this mode the aggregate root tracks changes in the form of events and knows not to apply any changes if the lifecycle has ended.
+However, if the aggregate root is written to make use of [[aggregate root event application]] then it is possible to defer responsibility for lifecycle management to the base class. In the example below, calling the ```Scrap``` method more than once will throw a [[business exception|Business Exceptions]]. This happens because in this mode the aggregate root tracks changes in the form of events and knows not to apply any changes if the lifecycle has ended.
 
 ```csharp
 public class Car : dddlib.AggregateRoot
