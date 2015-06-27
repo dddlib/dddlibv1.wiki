@@ -2,9 +2,7 @@
 * [[Home]]
 * Quickstart
 * [[Guidelines]]
-* Concepts
- - [[Domain Model Reuse]]
- - [[Persistence Ignorance]]
+* [[Concepts]]
 * Extensibility
 
 ## dddlib
