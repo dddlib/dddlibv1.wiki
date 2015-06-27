@@ -12,7 +12,7 @@
  - [[Event Application|Aggregate Root Event Application]]
  - [[Entity Mapping|Aggregate Root Entity Mapping]]
  - [[Value Object Mapping|Aggregate Root Value Object Mapping]]
- - [[Reconstitution]]
+ - [[Reconstitution|Aggregate Root Reconstitution]]
  - [[Mementos|Aggregate Root Mementos]]
 * [[Entities]]
  - [[Equality|Entity Equality]]
