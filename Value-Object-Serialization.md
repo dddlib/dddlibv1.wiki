@@ -49,8 +49,8 @@ If a value object requires custom serialization it is possible to specify a seri
   
       public object Deserialize(string serializedValueObject)
       {
-          var registrationNumber = serializedValueObject;
-          return new Registration(registrationNumber);
+          var number = serializedValueObject;
+          return new Registration(number);
       }
   }
   ```
