@@ -10,10 +10,9 @@
    ```public class SomeOtherThing : dddlib.Entity { }```  
 
  - Create a [[value object|value objects]] by creating a class that inherits from ```ValueObject<T>```:  
-   ```public sealed class SomeValue : dddlib.ValueObject<SomeValue> { }```
+   ```public sealed class SomeValue : dddlib.ValueObject<SomeValue> { }```  
 
-3. Configure your domain model. Again, for best results follow the [[guidelines]].
- - Create and implement a [[bootstrapper]] by creating a class that implements from ```IBootstrapper```:  
+3. Configure your domain model by creating a [[bootstrapper]] class that implements from ```IBootstrapper```:  
 
     ```csharp  
     internal class Bootstrapper : dddlib.Configuration.IBootstrapper
@@ -24,3 +23,7 @@
         }
     } 
     ```  
+Again, for best results follow the [[guidelines]].
+
+Below are some examples of domain models written using **dddlib**:
+- ScheduleR
