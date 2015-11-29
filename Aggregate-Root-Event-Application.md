@@ -58,3 +58,4 @@ public class CarRegistered
     public string Registration { get; set; }
 }
 ```
+In this example, the re-written model separates the business logic from the change in state. After the business logic has been validated a call is made to ```Apply``` with an event that describes the change in state. Internally, a call is made to the private ```Handle``` method where the change in state is applied to the aggregate.
