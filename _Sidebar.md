@@ -19,6 +19,7 @@
 * [[Value Objects]]
  - [[Equality|Value Object Equality]]
  - [[Serialization|Value Object Serialization]]
+* [[Services]]
 * [[Bootstrapper]]
 * [[Business Exceptions]]
 
