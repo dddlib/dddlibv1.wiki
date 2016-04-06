@@ -4,40 +4,44 @@
  - Open Package Manager Console
  - ```PM> Install-Package dddlib```
 
-2. Create your domain model. For best results follow the [[guidelines]].
- - To create an [[aggregate root|aggregate roots]], create a class that inherits from ```AggregateRoot```:  
-   ```csharp
-public class MyAggregateRoot : dddlib.AggregateRoot
-{
-}
-```  
+2. Create your domain model. For best results follow the [[guidelines]].  
 
- - To create an [[entity|entities]], create a class that inherits from ```Entity```:  
-   ```csharp
-public class SomeOtherThing : dddlib.Entity
-{
-}
-```  
+   ```csharp  
+   public class Car : dddlib.AggregateRoot
+   {
+       public Car(string registration)
+       {
+           // business logic goes here...
+           this.Registration = registration;
+       }
 
- - To create a [[value object|value objects]], create a class that inherits from ```ValueObject<T>```:  
-   ```csharp
-public sealed class SomeValue : dddlib.ValueObject<SomeValue>
-{
-}
-```  
+       [dddlib.NaturalKey]
+       public string Registration { get; private set; }
+   } 
+    ```
 
-3. Configure your domain model by creating a [[bootstrapper]] class that implements from ```IBootstrapper```:  
+3. Optionally, configure your domain model by creating a [[bootstrapper]] class that implements from ```IBootstrapper```. Again, for best results follow the [[guidelines]].  
 
-    ```csharp  
-    internal class Bootstrapper : dddlib.Configuration.IBootstrapper
-    {
-        public void Bootstrap(dddlib.Configuration.IConfiguration configure)
-        {
-            // configuration goes here...
-        }
-    } 
+   ```csharp  
+   internal class Bootstrapper : dddlib.Configuration.IBootstrapper
+   {
+       public void Bootstrap(dddlib.Configuration.IConfiguration configure)
+       {
+           // configuration goes here...
+           configure.AggregateRoot<Car>().ToUseNaturalKey(car => car.Registration);
+       }
+   } 
     ```  
-Again, for best results follow the [[guidelines]].
+
+3. Use your domain model. Optionally [[persist|Quickstart (Persistence)]] your [[aggregate roots]] once they have been created.   
+
+   ```csharp  
+   var car = new Car("W807 ASB");
+   var sameCar = new Car("W807 ASB");
+
+   // trivial example of usage...
+   var areEqual = car == sameCar;
+    ```
 
 Below are some examples of domain models written using **dddlib**:
 - ScheduleR
