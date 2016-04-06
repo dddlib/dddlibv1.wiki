@@ -33,7 +33,7 @@
    } 
     ```  
 
-3. Use your domain model. Optionally [[persist|Quickstart (Persistence)]] your [[aggregate roots]] once they have been created.   
+4. Use your domain model. 
 
    ```csharp  
    var car = new Car("W807 ASB");
@@ -42,6 +42,8 @@
    // trivial example of usage...
    var areEqual = car == sameCar;
     ```
+
+5. Optionally, [[persist|Quickstart (Persistence)]] your [[aggregate roots]] once they have been created.   
 
 Below are some examples of domain models written using **dddlib**:
 - ScheduleR
