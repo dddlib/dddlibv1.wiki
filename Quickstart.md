@@ -5,6 +5,7 @@
  - ```PM> Install-Package dddlib```
 
 2. Create your domain model. For best results follow the [[guidelines]].  
+   _The code below is provided as an example only._
 
    ```csharp  
    public class Car : dddlib.AggregateRoot
@@ -21,6 +22,7 @@
     ```
 
 3. Optionally, configure your domain model by creating a [[bootstrapper]] class that implements from ```IBootstrapper```. Again, for best results follow the [[guidelines]].  
+   _The code below is provided as an example only._
 
    ```csharp  
    internal class Bootstrapper : dddlib.Configuration.IBootstrapper
@@ -33,7 +35,8 @@
    } 
     ```  
 
-4. Use your domain model. 
+4. Use your domain model.  
+   _The code below is provided as an example only._
 
    ```csharp  
    var car = new Car("W807 ASB");
