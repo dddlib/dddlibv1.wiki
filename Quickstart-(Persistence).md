@@ -4,24 +4,12 @@
  - ```PM> Install-Package dddlib.Persistence```
 
 2. Create your [[domain model|Quickstart]]. For best results follow the [[guidelines]].
-    ```csharp  
-    public class Car : dddlib.AggregateRoot
-    {
-    } 
-    ```  
 
-3. Create a bootstrapper. Again, for best results follow the [[guidelines]].
-    ```csharp  
-    internal class Bootstrapper : dddlib.AggregateRoot
-    {
-    } 
-    ```  
+3. Choose your persistence mechanism.
 
-4. Choose your persistence mechanism.
-
-5. Persist an instance of your aggregate root:
+4. Persist an instance of your aggregate root:
     ```csharp  
-    var car = new Car();
+    var car = new Car("W807 ASB");
     var repository = new dddlib.EventStoreRepository();
     repository.Save(car);
     ```  
