@@ -1,4 +1,4 @@
-In **dddlib** value objects are serialized when they are the natural key of an aggregate root that is being persisted. Default serialization converts the values of the public properties of a value object into a JSON representation. If custom value object serialization is required then this can be specified in the [[bootstrapper]] for the assembly.
+In **dddlib** [[value objects]] are serialized when they are the natural key of an aggregate root that is being persisted. Default serialization converts the values of the public properties of a value object into a JSON representation. If custom value object serialization is required then this can be specified in the [[bootstrapper]] for the assembly.
 
 > The serialized representation is _never_ used for equality operations.
 
