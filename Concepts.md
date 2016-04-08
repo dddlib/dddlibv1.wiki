@@ -1,4 +1,4 @@
-One of the driving factors behind the design of **dddlib** was to have a domain model that was entirely independent of the persistence layer. Any domain model created with this library that is written following the [[guidelines]] may be packaged, and shipped in isolation. These models will automatically support domain model reuse and persistence ignorance.
+One of the driving factors behind the design of **dddlib** was to have a domain model that was entirely independent of the persistence layer. Any domain model created with this library that is written following the [[guidelines]] may be packaged and shipped in isolation. These models will automatically support domain model reuse and persistence ignorance.
 
 #### Domain Model Reuse
 On occasion it may be desirable to extend some part of an existing domain model. In this situation **dddlib** provides the original model author with the ability to customize all aspects of the model that are required to facilitate reuse.
