@@ -18,8 +18,3 @@ public sealed class SomeValue : dddlib.ValueObject<SomeValue>
 {
 }
 ```  
-
-The linked topics below detail how to customize the model for reuse:
-* [[Aggregate Root Reconstitution]]
-* [[Aggregate Root Mementos]]
-* [[Value Object Serialization]]
