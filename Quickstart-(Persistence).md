@@ -56,26 +56,26 @@
 
 3. Choose your persistence mechanism and persist (and reconstitute) an instance of your [[aggregate root|aggregate roots]].  
 
-   - To use conventional persistence:
+   To use conventional persistence:  
 
-     ```csharp  
-     // optionally, use SQL Server: new dddlib.Persistence.SqlServer.SqlServerRepository<Car>();
-     var repository = new dddlib.Persistence.Memory.MemoryRepository<Car>();
+  ```csharp  
+  // optionally, use SQL Server: new dddlib.Persistence.SqlServer.SqlServerRepository<Car>();
+  var repository = new dddlib.Persistence.Memory.MemoryRepository<Car>();
 
-     var car = new Car("W807ASB");
-     repository.Save(car);
+  var car = new Car("W807ASB");
+  repository.Save(car);
 
-     var sameCar = repository.Load(car.Registration);
-     ```  
+  var sameCar = repository.Load(car.Registration);
+  ```  
 
-   - To use event based persistence:
+  To use event based persistence:  
 
-     ```csharp  
-     // optionally, use SQL Server: new dddlib.Persistence.SqlServer.SqlServerEventStoreRepository();
-     var repository = new dddlib.Persistence.Memory.MemoryEventStoreRepository();
+  ```csharp  
+  // optionally, use SQL Server: new dddlib.Persistence.SqlServer.SqlServerEventStoreRepository();
+  var repository = new dddlib.Persistence.Memory.MemoryEventStoreRepository();
 
-     var car = new Car("W807ASB");
-     repository.Save(car);
+  var car = new Car("W807ASB");
+  repository.Save(car);
 
-     var sameCar = repository.Load<Car>(car.Registration);
-     ```  
+  var sameCar = repository.Load<Car>(car.Registration);
+  ```  
