@@ -54,7 +54,7 @@
     }
     ```
 
-3. Choose which persistence mechanism to use to persist (and reconstitute) an instance of your [[aggregate root|aggregate roots]].  
+3. Choose which persistence mechanism to use to persist (and reconstitute) an [[aggregate root|aggregate roots]].  
 
    To use conventional persistence:  
 
