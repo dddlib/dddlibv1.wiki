@@ -1,11 +1,11 @@
-> It is important to note that there is no "quickstart" to modelling a domain as every model will be specific to the bounded context within which the domain is being modelled. However, you can find the basics principals below for using **dddlib** to write a model for your domain.
+> It is important to note that there is no "quick start" to modelling a domain as every model will be specific to the bounded context within which the domain is being modelled. However, you can find the basics principals below for using **dddlib** to write a model for your domain.
 
 1. Install the **dddlib** nuget package into your solution:
  - Open Package Manager Console
  - ```PM> Install-Package dddlib```
 
 2. Create your domain model. For best results follow the [[guidelines]].  
-   _The code below is provided as an example only._
+   _The code below is provided as an example only and does not satisfy the requirements for persistence. For an example that does please refer to the [[persistence quick start|Quickstart (Persistence)]]._
 
    ```csharp  
    public class Car : dddlib.AggregateRoot
