@@ -1,4 +1,4 @@
-> It is important to note that there is no _"quick start"_ to modelling a domain as every model will be specific within the bounded context of the domain being modelled. However, you can find the basics principals below for using **dddlib** to write a model for your domain.
+> It is important to note that there is no "quickstart" to modelling a domain as every model will be specific to the bounded context within which the domain is being modelled. However, you can find the basics principals below for using **dddlib** to write a model for your domain.
 
 1. Install the **dddlib** nuget package into your solution:
  - Open Package Manager Console
