@@ -59,7 +59,7 @@
    To use conventional persistence:  
 
   ```csharp  
-  // optionally, use SQL Server: new dddlib.Persistence.SqlServer.SqlServerRepository<Car>();
+  // for SQL Server: new dddlib.Persistence.SqlServer.SqlServerRepository<Car>();
   var repository = new dddlib.Persistence.Memory.MemoryRepository<Car>();
 
   var car = new Car("W807ASB");
@@ -71,7 +71,7 @@
   To use event based persistence:  
 
   ```csharp  
-  // optionally, use SQL Server: new dddlib.Persistence.SqlServer.SqlServerEventStoreRepository();
+  // for SQL Server: new dddlib.Persistence.SqlServer.SqlServerEventStoreRepository();
   var repository = new dddlib.Persistence.Memory.MemoryEventStoreRepository();
 
   var car = new Car("W807ASB");
