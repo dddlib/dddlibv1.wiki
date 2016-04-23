@@ -4,20 +4,20 @@ Below is a conventional aggregate root modelling a (trivial) vehicle:
 ```csharp
 public class Vehicle : dddlib.AggregateRoot
 {
-    public Vehicle(string number)
+    public Vehicle(string registration)
     {
         // business logic
-        if (string.IsNullOrEmpty(number) ||
-            !number.StartsWith("J", System.StringComparison.OrdinalIgnoreCase))
+        if (string.IsNullOrEmpty(registration) ||
+            !registration.StartsWith("J", System.StringComparison.OrdinalIgnoreCase))
         {
             throw new dddlib.BusinessException(
                 string.Format(
                     "The specified registration '{0}' must start with a 'J'.", 
-                    number));
+                    registration));
         }
 
         // change in state
-        this.Registration = number;
+        this.Registration = registration;
     }
 
     [dddlib.NaturalKey]
@@ -28,19 +28,19 @@ This model can be re-written to make use of the event application functionality:
 ```csharp
 public class Car : dddlib.AggregateRoot
 {
-    public Car(string number)
+    public Car(string registration)
     {
         // business logic
         if (string.IsNullOrEmpty(registration) ||
-            !number.StartsWith("J", System.StringComparison.OrdinalIgnoreCase))
+            !registration.StartsWith("J", System.StringComparison.OrdinalIgnoreCase))
         {
             throw new dddlib.BusinessException(
                 string.Format(
                     "The specified registration '{0}' must start with a 'J'.", 
-                    number));
+                    registration));
         }
 
-        this.Apply(new CarRegistered { Registration = number});
+        this.Apply(new CarRegistered { Registration = registration});
     }
 
     [dddlib.NaturalKey]
