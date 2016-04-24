@@ -25,7 +25,7 @@
 * [[Business Exceptions]]
 
 ## dddlib.Persistence
-* [[Memento Persistence]]
+* [[Conventional Persistence]]
  - [[In-Memory|Memory Memento Persistence]]
  - [[SQL Server|SQL Server Memento Persistence]]
 * [[Event Persistence]]
