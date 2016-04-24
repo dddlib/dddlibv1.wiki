@@ -31,3 +31,4 @@
 * [[Event Persistence]]
  - [[In-Memory|Memory Event Persistence]]
  - [[SQL Server|SQL Server Event Persistence]]
+* [[Serialization]]
