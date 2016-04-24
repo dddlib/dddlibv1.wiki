@@ -28,7 +28,7 @@
 * [[Conventional Persistence]]
  - [[In-Memory|Memory Memento Persistence]]
  - [[SQL Server|SQL Server Memento Persistence]]
-* [[Event Persistence]]
+* [[Event Sourcing Persistence]]
  - [[In-Memory|Memory Event Persistence]]
  - [[SQL Server|SQL Server Event Persistence]]
 * [[Serialization]]
