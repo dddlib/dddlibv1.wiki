@@ -10,8 +10,6 @@
  - [[Equality|Aggregate Root Equality]]
  - [[Lifecycle Management|Aggregate Root Lifecycle Management]]
  - [[Event Application|Aggregate Root Event Application]]
- - [[Entity Mapping|Aggregate Root Entity Mapping]]
- - [[Value Object Mapping|Aggregate Root Value Object Mapping]]
  - [[Reconstitution|Aggregate Root Reconstitution]]
  - [[Mementos|Aggregate Root Mementos]]
 * [[Entities]]
