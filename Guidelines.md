@@ -1,20 +1,20 @@
- - To create an [[aggregate root|aggregate roots]], create a class that inherits from ```AggregateRoot```:  
+ - To create an [[aggregate root|aggregate roots]], create a class that inherits from `AggregateRoot`:  
    ```csharp
-public class MyAggregateRoot : dddlib.AggregateRoot
-{
-}
-```  
+    public class MyAggregateRoot : dddlib.AggregateRoot
+    {
+    }
+    ```  
 
- - To create an [[entity|entities]], create a class that inherits from ```Entity```:  
+ - To create an [[entity|entities]], create a class that inherits from `Entity`:  
    ```csharp
-public class SomeOtherThing : dddlib.Entity
-{
-}
-```  
+    public class SomeOtherThing : dddlib.Entity
+    {
+    }
+    ```  
 
- - To create a [[value object|value objects]], create a class that inherits from ```ValueObject<T>```:  
+ - To create a [[value object|value objects]], create a class that inherits from `ValueObject<T>`:  
    ```csharp
-public sealed class SomeValue : dddlib.ValueObject<SomeValue>
-{
-}
-```  
+    public sealed class SomeValue : dddlib.ValueObject<SomeValue>
+    {
+    }
+    ```  
